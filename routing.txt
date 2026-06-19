@@ -1,1 +1,1 @@
- Tuyến đường 1: HaNoi Hub -> DaNang Hub. 
+ Tuyến đường 1: HaNoi Hub -> DaNang Hub. (tải trọng tối đa : 50 Tấn)
